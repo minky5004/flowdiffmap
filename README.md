@@ -14,7 +14,7 @@
 
 [![/help 리스너 추가 커밋의 흐름도](docs/example/discord-bot-flow.png)](docs/example/discord-bot-flow.md)
 
-비-Spring 리포 — [DiscordBotPractice](https://github.com/minky5004/DiscordBotPractice) 의 `/help` 추가 커밋 [`84a7d6a`](https://github.com/minky5004/DiscordBotPractice/commit/84a7d6a) · 노드 47개 중 이 커밋에 걸린 8개만 — **[산출물 원본](docs/example/discord-bot-flow.md)**
+비-Spring 리포 — 디스코드 봇(JDA · 비공개 리포)의 `/help` 추가 커밋 `84a7d6a` · 노드 47개 중 이 커밋에 걸린 8개만 — **[산출물 원본](docs/example/discord-bot-flow.md)**
 
 ## 파이프라인
 
