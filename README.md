@@ -4,9 +4,12 @@
 
 ![CI](https://github.com/minky5004/flowdiffmap/actions/workflows/ci.yml/badge.svg)
 
-> 부모 커밋 대비 바뀐 메서드 · 호출만 칠한 Java 흐름도(Spring Boot 는 Controller → Service → Repository · 그 밖은 main · 리스너 진입점부터)를 커밋마다 쓰는 post-commit 훅
+> Java 프로젝트에 커밋할 때마다, 그 커밋으로 달라진 호출 흐름을 색칠한 그림으로 남기는 도구
 
-루트 · 빌드 파일 옆 모든 `src/main/java` 대상(멀티모듈) · 앱 실행 없는 소스 정적 분석 · 결과 파일 쓰기까지만 · 커밋은 사람 몫 — 훅 커밋 → 훅 재실행 루프 회피
+앱을 실행하지 않고 소스 코드만 읽어, 요청 하나가 어떤 메서드를 거치는지 그린다. Spring Boot 프로젝트는
+Controller → Service → Repository 순서로, 그 밖의 프로젝트는 `main` 과 이벤트 리스너부터 따라간다. 여러 모듈로 나뉜
+프로젝트도 읽는다. git 이 커밋 직후 불러 주는 훅(post-commit)으로 돌고, 그림 파일을 쓰기만 할 뿐 커밋은 하지 않는다 —
+훅이 커밋까지 하면 그 커밋이 다시 훅을 부르기 때문이다.
 
 [![주문 생성 → 주문 취소 교체 커밋의 흐름도](docs/example/request-flow.png)](docs/example/request-flow.md)
 
